@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import java.util.*?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.FlowPane?>
+
+<FlowPane xmlns="http://javafx.com/javafx"
+          xmlns:fx="http://javafx.com/fxml"
+          fx:controller="com.example.exchange.login.Login"
+          stylesheets="@login.css"
+          prefHeight="400.0"
+          prefWidth="600.0"
+          orientation="VERTICAL"
+          vgap="10"
+          alignment="CENTER">
+
+    <Label styleClass="title" text="Login"/>
+
+    <Label text="Username"/>
+    <TextField fx:id="usernameTextField"/>
+
+    <Label text="Password"/>
+    <TextField fx:id="passwordTextField"/>
+
+    <Button text="Login" onAction="#login"/>
+    <Label fx:id="statusLabel" text=""/>
+</FlowPane>

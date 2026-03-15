@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+
+<BorderPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:id="borderPane"
+            fx:controller="com.example.exchange.Parent"
+            stylesheets="@parent.css"
+            prefWidth="600.0">
+    <left>
+        <VBox spacing="5" styleClass="nav-container" fillWidth="true">
+            <Button styleClass="nav-button" text="Exchange Rate" onAction="#ratesSelected"/>
+            <Button fx:id="transactionButton" styleClass="nav-button" text="Transactions" onAction="#transactionsSelected"/>
+            <Button fx:id="loginButton" styleClass="nav-button" text="Login" onAction="#loginSelected"/>
+            <Button fx:id="registerButton" styleClass="nav-button" text="Register" onAction="#registerSelected"/>
+            <Button fx:id="logoutButton" styleClass="nav-button" text="Logout" onAction="#logoutSelected"/>
+        </VBox>
+    </left>
+</BorderPane>

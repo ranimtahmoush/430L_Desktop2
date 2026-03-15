@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="com.example.exchange.rates.Rates"
+      spacing="12"
+      styleClass="rates-root"
+      stylesheets="@rates.css">
+    <padding>
+        <Insets top="24" right="24" bottom="24" left="24"/>
+    </padding>
+
+    <Label text="Rates Section" styleClass="title"/>
+
+    <GridPane hgap="10" vgap="10">
+        <Label text="Amount" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <TextField fx:id="amountTextField" promptText="Enter amount" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+
+        <Label text="From" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <ComboBox fx:id="fromCurrencyComboBox" prefWidth="180" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+
+        <Label text="To" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <ComboBox fx:id="toCurrencyComboBox" prefWidth="180" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+
+        <Button text="Calculate" onAction="#calculateExchange" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+    </GridPane>
+
+    <Label text="Converted Amount"/>
+    <Label fx:id="resultLabel" text="-" styleClass="result"/>
+    <Label fx:id="statusLabel" text="Loading exchange rates..."/>
+</VBox>
